@@ -1,18 +1,36 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/onelrian-header-Ivory.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/brand/onelrian-header-Graphite.svg">
-    <img alt="onelrian | DevOps &amp; Automation" src="./assets/brand/onelrian-header-Graphite.svg" width="680">
-  </picture>
-  <br>
-  <em>Infrastructure Engineer · Platform Engineering · SRE</em>
+
+![Header](https://capsule-render.vercel.app/api?type=venom&color=0:4A90E2,50:7B68EE,100:9B59B6&height=200&section=header&text=Onelrian&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=55&bg_color=0D1117)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/onelrian-mark-Ivory.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/onelrian-mark-Graphite.svg">
+  <img src="./assets/brand/onelrian-mark-Graphite.svg" alt="onelrian butterfly" width="70">
+</picture>
+
 </div>
 
-I’m Onel. I build and operate cloud-native platforms, from provisioning clusters and automating delivery to securing networks and making systems observable.
+<div align="center">
+<em>Infrastructure Engineer · Platform Engineering · SRE</em>
+</div>
 
-### Featured project
+<br>
 
-[**AuditBridge**](https://github.com/onelrian/auditbridge) is my open-source Rust project for sending NetBird audit events to Loki, Wazuh, HTTP, or syslog.
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Platform+engineering+at+the+intersection+of+reliability+and+scale;Full-stack+observability+from+metrics+to+distributed+traces;Secure+networking+and+infrastructure+automation+by+default;Delivery+pipelines+that+ship+and+heal+themselves&center=true&width=860&size=20&duration=3500&pause=1000&color=58a6ff)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+<div align="center">
+<blockquote>
+<em>I design and operate cloud-native platforms end to end, from <strong>cluster provisioning</strong> through <strong>automated delivery</strong>, <strong>secure networking</strong>, and <strong>full-stack observability</strong>.</em><br><br>
+<em>Infrastructure is code, delivery is automated, and <strong>security posture is enforced from the foundation up</strong>, not bolted on after.</em><br><br>
+<em>Most of that work runs in production systems that stay private by nature; this profile reflects the same standards.</em>
+</blockquote>
+</div>
 
 ---
 
@@ -91,6 +109,10 @@ I’m Onel. I build and operate cloud-native platforms, from provisioning cluste
 <div align="center">
   <img src="https://readme-stats-plum-nine.vercel.app/api?username=onelrian&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" height="180" alt="GitHub Stats"/>
   <img src="https://readme-stats-plum-nine.vercel.app/api/top-langs?username=onelrian&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="180" alt="Top Languages"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=onelrian&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117" height="180" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
