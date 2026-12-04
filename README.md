@@ -1,6 +1,10 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:4A90E2,50:7B68EE,100:9B59B6&height=200&section=header&text=Onelrian&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=55&bg_color=0D1117)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/onelrian-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/onelrian-hero-light.svg">
+  <img src="./assets/brand/onelrian-hero-light.svg" alt="onelrian" width="860" height="200">
+</picture>
 
 </div>
 
@@ -36,12 +40,12 @@
 <table>
 <tr>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/kubernetes.svg" alt="Kubernetes" title="Kubernetes"/><br><sub>Kubernetes</sub></td>
-<td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/docker.svg" alt="Docker" title="Docker"/><br><sub>Docker</sub></td>
+<td align="center" width="80"><img width="40" height="40" src="./assets/stack/docker.svg" alt="Docker" title="Docker"/><br><sub>Docker</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/openstack.svg" alt="OpenStack" title="OpenStack"/><br><sub>OpenStack</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/proxmox-light.svg" alt="Proxmox" title="Proxmox"/><br><sub>Proxmox</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/talos.svg" alt="Talos Linux" title="Talos Linux"/><br><sub>Talos Linux</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/aws-light.svg" alt="AWS" title="Amazon Web Services"/><br><sub>AWS</sub></td>
-<td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/google-cloud.svg" alt="Google Cloud" title="Google Cloud"/><br><sub>GCP</sub></td>
+<td align="center" width="80"><img width="40" height="40" src="./assets/stack/google-cloud.svg" alt="Google Cloud" title="Google Cloud"/><br><sub>GCP</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-azure.svg" alt="Microsoft Azure" title="Microsoft Azure"/><br><sub>Azure</sub></td>
 </tr>
 </table>
@@ -51,7 +55,7 @@
 <tr>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/terraform.svg" alt="Terraform" title="Terraform"/><br><sub>Terraform</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/ansible-light.svg" alt="Ansible" title="Ansible"/><br><sub>Ansible</sub></td>
-<td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/helm.svg" alt="Helm" title="Helm"/><br><sub>Helm</sub></td>
+<td align="center" width="80"><img width="40" height="40" src="./assets/stack/helm.svg" alt="Helm" title="Helm"/><br><sub>Helm</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/argo-cd.svg" alt="ArgoCD" title="Argo CD"/><br><sub>ArgoCD</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" title="GitHub Actions"/><br><sub>GitHub Actions</sub></td>
 </tr>
@@ -86,7 +90,7 @@
 <table>
 <tr>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/python.svg" alt="Python" title="Python"/><br><sub>Python</sub></td>
-<td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/rust.svg" alt="Rust" title="Rust"/><br><sub>Rust</sub></td>
+<td align="center" width="80"><img width="40" height="40" src="./assets/stack/rust.svg" alt="Rust" title="Rust"/><br><sub>Rust</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/typescript.svg" alt="TypeScript" title="TypeScript"/><br><sub>TypeScript</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nextjs-light.svg" alt="Next.js" title="Next.js"/><br><sub>Next.js</sub></td>
 <td align="center" width="80"><img width="40" height="40" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/postgresql.svg" alt="PostgreSQL" title="PostgreSQL"/><br><sub>PostgreSQL</sub></td>
@@ -106,7 +110,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-streak-stats-delta.vercel.app/?user=onelrian&locale=en&mode=daily&theme=github-dark-blue&hide_border=true&border_radius=5&background=0D1117" height="180" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=onelrian&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117" height="180" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
