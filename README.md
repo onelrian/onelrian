@@ -1,11 +1,9 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=venom&color=0:4A90E2,50:7B68EE,100:9B59B6&height=200&section=header&text=Onelrian&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=55&bg_color=0D1117)
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/onelrian-mark-Ivory.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/onelrian-mark-Graphite.svg">
-  <img src="./assets/brand/onelrian-mark-Graphite.svg" alt="onelrian butterfly" width="70">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/onelrian-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/onelrian-hero-light.svg">
+  <img src="./assets/brand/onelrian-hero-light.svg" alt="onelrian" width="860" height="200">
 </picture>
 
 </div>

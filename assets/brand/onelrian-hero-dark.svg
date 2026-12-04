@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-labelledby="title">
+  <title id="title">onelrian: a butterfly moves behind the wordmark</title>
+  <defs>
+    <linearGradient id="wings" x1="0" y1="0" x2="1" y2=".36" gradientUnits="objectBoundingBox">
+      <stop stop-color="#5B94F5"/><stop offset="1" stop-color="#9D73E5"/>
+    </linearGradient>
+  </defs>
+  <style>
+    /* Motion is confined to the butterfly. The accessible wordmark remains still. */
+    .butterfly { transform-box: view-box; transform-origin: 430px 102px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .butterfly { animation: wing-breathe 7s ease-in-out infinite; }
+    }
+    @keyframes wing-breathe {
+      0%, 100% { transform: translateY(1px) scale(1, 1); }
+      37% { transform: translateY(-6px) scale(.92, 1.05); }
+      72% { transform: translateY(2px) scale(1.04, .97); }
+    }
+  </style>
+  <g class="butterfly" opacity="0.61">
+    <path d="M8 17 C28 9 50 15 64 28 C78 15 100 9 120 17 C106 21 104 41 80 39 C94 46 89 56 80 56 C72 56 66 48 64 39 C62 48 56 56 48 56 C39 56 34 46 48 39 C24 41 22 21 8 17 Z M24 19 C34 18 39 23 49 34 C36 34 32 24 24 19 Z M104 19 C94 18 89 23 79 34 C92 34 96 24 104 19 Z M40 21 C46 20 49 23 53 28 C46 28 45 25 40 21 Z M88 21 C82 20 79 23 75 28 C82 28 83 25 88 21 Z" transform="translate(238 0) scale(3)" fill="url(#wings)" fill-rule="evenodd"/>
+  </g>
+  <g transform="translate(285.376 125) scale(0.06900000 -0.06900000)" fill="#F4F2EB" stroke="#161B22" stroke-opacity=".82" stroke-width="45" stroke-linejoin="round" paint-order="stroke fill">
+    <path transform="translate(0 0)" d="M574 274Q574 138 502.5 64.0Q431 -10 308 -10Q232 -10 172.5 23.0Q113 56 79.0 119.5Q45 183 45 274Q45 410 116.0 483.0Q187 556 311 556Q388 556 447.0 523.0Q506 490 540.0 427.5Q574 365 574 274ZM197 274Q197 193 223.5 151.5Q250 110 310 110Q369 110 395.5 151.5Q422 193 422 274Q422 355 395.5 395.5Q369 436 309 436Q250 436 223.5 395.5Q197 355 197 274Z"/><path transform="translate(619 0)" d="M388 556Q476 556 529.0 508.5Q582 461 582 356V0H433V319Q433 378 412.0 407.5Q391 437 345 437Q277 437 252.0 390.5Q227 344 227 257V0H78V546H192L212 476H220Q246 518 291.5 537.0Q337 556 388 556Z"/><path transform="translate(1276 0)" d="M303 556Q416 556 482.0 491.5Q548 427 548 308V236H196Q198 173 233.5 137.0Q269 101 332 101Q385 101 428.0 111.5Q471 122 517 144V29Q477 9 432.5 -0.5Q388 -10 325 -10Q243 -10 180.0 20.5Q117 51 81.0 113.0Q45 175 45 269Q45 365 77.5 428.5Q110 492 168.0 524.0Q226 556 303 556ZM304 450Q261 450 232.5 422.0Q204 394 199 335H408Q407 385 382.0 417.5Q357 450 304 450Z"/><path transform="translate(1867 0)" d="M227 0H78V760H227Z"/><path transform="translate(2172 0)" d="M383 556Q394 556 409.0 555.0Q424 554 433 552L422 412Q415 414 401.5 415.5Q388 417 378 417Q340 417 305.0 403.5Q270 390 248.5 360.0Q227 330 227 278V0H78V546H191L213 454H220Q244 496 286.0 526.0Q328 556 383 556Z"/><path transform="translate(2626 0)" d="M153 760Q186 760 210.0 744.5Q234 729 234 687Q234 646 210.0 630.0Q186 614 153 614Q119 614 95.5 630.0Q72 646 72 687Q72 729 95.5 744.5Q119 760 153 760ZM227 546V0H78V546Z"/><path transform="translate(2931 0)" d="M302 557Q412 557 470.5 509.5Q529 462 529 364V0H425L396 74H392Q357 30 318.0 10.0Q279 -10 211 -10Q138 -10 90.0 32.5Q42 75 42 163Q42 250 103.0 291.5Q164 333 286 337L381 340V364Q381 407 358.5 427.0Q336 447 296 447Q256 447 218.0 435.5Q180 424 142 407L93 508Q137 531 190.5 544.0Q244 557 302 557ZM323 251Q251 249 223.0 225.0Q195 201 195 162Q195 128 215.0 113.5Q235 99 267 99Q315 99 348.0 127.5Q381 156 381 208V253Z"/><path transform="translate(3535 0)" d="M388 556Q476 556 529.0 508.5Q582 461 582 356V0H433V319Q433 378 412.0 407.5Q391 437 345 437Q277 437 252.0 390.5Q227 344 227 257V0H78V546H192L212 476H220Q246 518 291.5 537.0Q337 556 388 556Z"/>
+  </g>
+</svg>
