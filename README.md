@@ -114,7 +114,7 @@
 </div>
 
 <div align="center">
-  <!-- line-link:start --><a href="https://github.com/onelrian?tab=overview&from=2026-11-26&to=2026-12-25"><!-- line-link:end -->
+  <!-- line-link:start --><a href="https://github.com/onelrian?tab=overview&from=2026-11-27&to=2026-12-26"><!-- line-link:end -->
     <img src="./assets/contribution-line-chart.svg" width="100%" alt="Contribution Graph"/>
   </a>
 </div>
